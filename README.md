@@ -1,6 +1,6 @@
 # Revisiting a Published NLP Study: Do Transformers Beat Classical ML on Small Datasets?
 
-A follow-up to my own published research — fine-tuning a pretrained transformer (BanglaBERT) on the same dataset used in my co-authored paper, to test whether a modern transformer actually outperforms the classical ML and DL models we originally used.
+A follow-up to a published research — fine-tuning a pretrained transformer (BanglaBERT) on the same dataset used in this original paper, to test whether a modern transformer actually outperforms the classical ML and DL models they originally used.
 
 **Original paper:** Kobra, Kobra, **Sarkar Sammi**, Rahman, Khushbu, Islam. *"Multihead Text Mining from COVID-19 Feedback Using Machine Learning, Deep Learning, and Hybrid Deep Learning Approaches."* Journal of Sensors, Wiley, 2024. [DOI: 10.1155/2024/3027199](https://doi.org/10.1155/2024/3027199)
 
@@ -58,6 +58,6 @@ The social-life column showed the highest variance across folds (±3.32 points, 
 
 ## About Me
 
-**Samrina Sarkar Sammi** — M2 Data Science & Network Intelligence student, Télécom SudParis. Co-author of the original published study this project revisits.
+**Yeasin Arafath** — MSc Computer Technology (Master of Electronic &amp; Information Engineering), Harbin Institute of Technology Shenzhen Graduate School (Shenzhen/China)
 
-[LinkedIn](https://www.linkedin.com/in/samrina-sarkar-sammi-a8b716424/) · [GitHub](https://github.com/samrinasarkar-sammi) · samrinasarkar@gmail.com
+[LinkedIn](https://www.linkedin.com/in/yeasin-arafath-shahin/) · yeasinarfatshahinbu@gmail.com
